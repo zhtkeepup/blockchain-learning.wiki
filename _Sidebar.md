@@ -1,4 +1,4 @@
-[Home](Home)
+[Home](Home1)
 * solidity智能合约开发
   * [初学solidity时的疑惑点及对应理解](初学solidity时的疑惑点及对应理解)
   * [未知](solidity/page-002-unknow)
